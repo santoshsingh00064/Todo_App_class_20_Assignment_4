@@ -1,0 +1,90 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: bisque;
+}
+
+.container {
+    max-width: 600px;
+    margin: 200px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.summary p {
+    margin: 5px 0;
+}
+
+.entry-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.entry-form input,
+.entry-form select,
+.entry-form button {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.entry-form button {
+    background-color: rgb(22, 234, 146);
+    /* background-color: blue; */
+    border: none;
+    cursor: pointer;
+    
+}
+
+.entry-form button:hover {
+    background-color: rgb(32, 173, 157);
+    /* background-color: bisque; */
+    /* color: white; */
+}
+
+.filters {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.filters label {
+    margin: 0px;
+}
+
+.entries ul {
+    list-style-type: none;
+    padding: o;
+}
+
+.entries li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: chocolate;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.entries botton {
+    background-color: cadetblue;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.entries botton:hover {
+    background-color: blueviolet;
+}
